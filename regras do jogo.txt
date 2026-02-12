@@ -1,0 +1,5 @@
+Existem 3 jogadores com 21 pontos cada 1, o objetivo é chegar a 1 ponto. 
+Por cada turno ganho decresce 1 ponto, se não ganhar nenhum turno durante uma ronda ganha 5 pontos.
+No inicio de cada ronda os jogadores recebem 3 cartas, um jogador escolhe o trunfo,  
+Os jogadores  recebem mais 2 cartas, depois os jogadores podem trocar ate 5 cartas por cartas do baralho.
+Seguindo as regras da sueca nos turnos, o utilizador joga a primeira carta do primeiro turno, depois começa o turno quem tiver ganho o turno anterior.
